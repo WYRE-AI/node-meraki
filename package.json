@@ -48,7 +48,7 @@
   },
   "homepage": "https://github.com/WYRE-AI/node-meraki#readme",
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^11.0.1",
     "@semantic-release/github": "^12.0.6",
     "@semantic-release/npm": "^13.1.4",
